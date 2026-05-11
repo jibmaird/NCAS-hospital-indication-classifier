@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# PyTorch checkpoints (model files — download from HuggingFace)
+*.pt
+*.pth
+*.bin
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Data files (not shared — see data/README.md)
+data/raw/
+data/clean/
+data/processed/
+*.csv
+!inference/example_input.csv
+
+# Weights & Biases
+wandb/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+logs/
+*.log
+*.err
+*.out
+
+# Outputs / results
+outputs/
+results/
+checkpoints/
